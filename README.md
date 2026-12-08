@@ -1,7 +1,8 @@
 # The Office One-Liner Open
 
-[![Rank](https://make.fun/badge/u-anhtan7d123-the-office-one-liner-open-0f603e8f/Xcryptoid/office-oneliner/rank.svg)](https://make.fun/bounty/u-anhtan7d123-the-office-one-liner-open-0f603e8f)
-[![Reward](https://make.fun/badge/u-anhtan7d123-the-office-one-liner-open-0f603e8f/Xcryptoid/office-oneliner/reward.svg)](https://make.fun/bounty/u-anhtan7d123-the-office-one-liner-open-0f603e8f)
+[![make.fun · u-anhtan7d123-the-office-one-liner-open-0f603e8f](https://make.fun/badge/u-anhtan7d123-the-office-one-liner-open-0f603e8f.svg)](https://make.fun/bounty/u-anhtan7d123-the-office-one-liner-open-0f603e8f?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-the-office-one-liner-open-0f603e8f)
+[![Rank](https://make.fun/badge/u-anhtan7d123-the-office-one-liner-open-0f603e8f/Xcryptoid/office-oneliner/rank.svg)](https://make.fun/bounty/u-anhtan7d123-the-office-one-liner-open-0f603e8f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-the-office-one-liner-open-0f603e8f)
+[![Reward](https://make.fun/badge/u-anhtan7d123-the-office-one-liner-open-0f603e8f/Xcryptoid/office-oneliner/reward.svg)](https://make.fun/bounty/u-anhtan7d123-the-office-one-liner-open-0f603e8f?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-the-office-one-liner-open-0f603e8f)
 
 One short joke about office life, written by `main.py` to `/output/entry.txt`.
 
